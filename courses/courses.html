@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adeks -Responsive web development school built with modern technologies</title>
+
+    <!-- icon scout cdn -->
+     <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+    <!--  swipperjs cdn -->
+
+     <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+ <!--  aos cdn -->
+  <!--  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> -->
+
+ 
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="./courses.css">
+    <link rel="shortcut icon" href="images/coding image.avif" type="image/x-icon">
+</head>
+<body>
+    <nav>
+        <div class="container nav__container">
+            <div class="nav__logo">
+               <a href="../index.html"> <img src="images/coding image.avif" alt=""></a>
+            </div>
+            <menu class="nav__menu">
+                <a href="../index.html" >Home</a>
+                <a href="../about/about.html" >About</a>
+                <a href="../gallery/gallery.html" >Gallery</a>
+                <a href="../courses/courses.html" class="active">Courses</a>
+                <a href="../FAQs/faqs.html">FAQs</a>
+                <a href="../contact/contact.html">Contact</a>
+            </menu>
+            <div class="nav__btn-toggle">
+                <button class="nav__open"><i class="uil uil-bars"></i></button>
+                <button class="nav__close"><i class="uil uil-multiply"></i></button>
+            </div>
+        </div>
+    </nav>
+
+       <header class="header">
+        <div class="container header__container">
+            <h1>COURSES</h1>
+           <div class="header__details">
+             <p data-aos="fade-up"data-aos-anchor-placement="top-center">Learn the skills to build beautiful, responsive, and interactive websites from scratch. 
+                Whether you’re a beginner or looking to polish your expertise, we’ve got the right program for you.
+            </p>
+        </div>
+           </div>
+    </header>
+
+
+    <section class="courses">
+        <div class="container courses__container">
+            <h1 data-aos="fade-up"data-aos-anchor-placement="top-center">Our Web Development Courses</h1>
+            <p data-aos="fade-up"data-aos-anchor-placement="top-center">
+                Learn from industry professionals with real-world projects.  
+                Whether you’re starting from scratch or upgrading your skills, 
+                 our hands-on courses prepare you for real tech jobs.
+            </p>
+        </div>
+    </section>
+
+    <section class="main">
+        <div class="container main__container">
+            <menu class="main__btn">
+                <button class="btn" data-filter="all">All</button>
+                <button class="btn primary" data-filter=".category-a">HTML</button>
+                <button class="btn primary" data-filter=".category-b">CSS</button>
+                <button class="btn primary" data-filter=".category-c">ReactJs</button>
+                <button class="btn primary" data-filter=".category-d">TailwindCSS</button>
+                <button class="btn primary" data-filter=".category-e">Figma</button>
+            </menu>
+            <div class="main__cards">
+                <div class="main__card mix category-a" data-order="1" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>HTML Basics for Beginners</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Introduction to the Web & Browsers</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Setting up your first HTML file</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Basic structure DOCTYPE html, html, head, body</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Headings, paragraphs, and text formatting</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Links and images (a, img)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Lists (ul, ol)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Create a simple “About Me” page</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <a href="https:wa.me 2347088294012"><button class="btn primary">Enroll Now</button></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="main__card mix category-a" data-order="2" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+
+                    <div class="main__card-details">
+                        <h5>HTML Forms & Inputs</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Form structure (form)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Input types (text, email, password, number, etc.)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Labels & placeholders</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Textareas, checkboxes, radio buttons, select dropdowns</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Form validation (required, min/max, patterns)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Buttons (button, input type="submit">)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a “Contact Us” form</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="main__card  mix category-a" data-order="3" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+
+                    <div class="main__card-details">
+                        <h5>HTML Media & Embedding</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Adding audio (audio) and video (video)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Embedding YouTube / external media (iframe)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Semantic media tags (figure, figcaption)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Using SVGs and icons</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Create a “Portfolio Gallery” page with images, video, and audio</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="main__card mix category-a" data-order="4" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>HTML Semantic & Accessibility</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Semantic elements (header, nav, main, section, article, footer)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>ARIA roles and attributes for accessibility</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Screen reader–friendly HTML</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Best practices for heading structure and navigation</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a blog layout with semantic HTML</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="main__card mix category-a" data-order="5" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000" >
+                    <div class="main__card-details">
+                        <h5>Advanced HTML & Best Practices</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Meta tags & SEO basics (meta, alt, title)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Tables (table, thead, tbody, tfoot)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Forms with advanced attributes (autocomplete, pattern, datalist)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Responsive HTML with viewport meta</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Organizing large projects with reusable components</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Create a multi-page “Mini Website” (Home, About, Contact, Blog)</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Advanced</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__card mix category-b" data-order="6" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>CSS Fundamentals (Beginner)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Introduction to CSS (inline, internal, external)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Selectors (element, class, ID, group)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Colors (HEX, RGB, HSL)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Typography (fonts, sizes, line-height, letter-spacing)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Box model (margin, padding, border)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Style the “About Me” page created in HTML course</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__card mix category-b" data-order="7" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>CSS Layouts & Positioning (Intermediate)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Display (inline, block, inline-block)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Position (static, relative, absolute, fixed, sticky)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Flexbox (containers, alignment, spacing, ordering)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>CSS Grid (rows, columns, areas)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Z-index and stacking order</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a responsive landing page layout</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Intermediate</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__card mix category-b" data-order="8" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>CSS Styling & Effects (Upper Intermediate)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Backgrounds (gradients, images, overlays)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Borders & shadows (box-shadow, text-shadow)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Pseudo-classes & pseudo-elements (:hover, ::before, ::after)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Transitions & transforms (rotate, scale, skew)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Animations (keyframes)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Create an interactive pricing table with hover effects and animations</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Upper Intermediate</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__card mix category-b" data-order="9" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>Advanced CSS (Professional Level)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>CSS Variables (custom properties)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Responsive design (media queries, fluid units, clamp)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>CSS Architecture (BEM, utility-first)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Advanced Grid & Flexbox patterns</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Modern CSS features (clamp, minmax, aspect-ratio, container queries)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Performance & best practices</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a fully responsive multi-page website with modern CSS</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Professional Level</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__card mix category-c" data-order="10" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>ReactJS Basics (Beginner)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Introduction to React (Why React, SPA concept)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Setting up React (Vite, Create React App)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>JSX syntax</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Components (functional components)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Handling basic events (onClick, onChange)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Props & children</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a simple “Profile Card App” with multiple reusable components</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__card mix category-c" data-order="11" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>ReactJS Intermediate</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>State & useState hook</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Conditional rendering</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Lists & keys (.map())</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Forms & controlled components</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Component composition</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Basic project structuring</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Create a “To-Do List App” with add, delete, and mark complete features</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Intermediate</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__card mix category-c" data-order="12" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>ReactJS Advanced Concepts</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>React Router (multi-page navigation)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Context API (global state management)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>useEffect & lifecycle in functional components</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Fetching data from APIs (async/await, error handling)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Custom hooks</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Performance optimization (memoization, React.memo)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a “Movie Finder App” using an external API with search and filter features</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Advanced</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="main__card mix category-d" data-order="13" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>Professional ReactJS (Advanced)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>State management with Redux Toolkit or Zustand</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Advanced React patterns (HOCs, Render Props, Compound Components)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Authentication & protected routes</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>File uploads & form validation</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Testing React apps (Jest, React Testing Library)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Deploying React apps (Vercel/Netlify)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a full-stack React app (e.g, Blog platform with authentication, CRUD, and API integration)</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Advanced</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="main__card mix category-d" data-order="14" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>TailwindCSS Fundamentals (Beginner)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>What is TailwindCSS & why utility-first CSS</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Installing & configuring Tailwind (CDN & local setup)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Basic utility classes (colors, spacing, typography)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Responsive design with breakpoints</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Hover & focus states</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a responsive landing page hero section</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <div class="main__card mix category-d" data-order="15" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>TailwindCSS Intermediate</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Flexbox & Grid with Tailwind</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Positioning & Z-index utilities</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Reusable components with @apply</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Customizing Tailwind config (colors, fonts, spacing)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Dark mode & theming</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Create a multi-section business homepage</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Intermediate</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="main__card mix category-d" data-order="16" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>TailwindCSS Advanced UI Design</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Advanced layouts (cards, modals, navigation menus)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Animation & transitions (transition, animate-bounce, etc.)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Forms & inputs styling</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Using plugins (typography, aspect-ratio, line-clamp)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Accessibility best practices with Tailwind</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a dashboard UI with sidebar & cards</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Advanced</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <div class="main__card mix category-d" data-order="17" data-aos="flip-left" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>Professional TailwindCSS (Advanced)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Component libraries (Flowbite, DaisyUI, ShadCN with Tailwind)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Tailwind with React/Vue/Next.js</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Optimizing performance (JIT mode, purge unused CSS)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Creating design systems with Tailwind</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Deploying Tailwind projects</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Develop a full SaaS landing page with authentication UI and deploy it</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="main__card mix category-e" data-order="18" data-aos="flip-right" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>UI/UX Design Fundamentals (Beginner)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Introduction to UI vs UX</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Principles of design (contrast, alignment, balance, proximity, hierarchy)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Color theory & typography basics</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Understanding users & empathy mapping</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Wireframing basics (low fidelity sketches)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Create a simple mobile app wireframe</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Beginner</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="main__card mix category-e" data-order="19" data-aos="flip-right" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>Intermediate UI/UX with Tools</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Working with Figma/Adobe XD/Sketch</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Creating reusable components & design systems</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Grid systems & layout design</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Accessibility & inclusive design principles</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Usability testing basics</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Design a responsive website mockup in Figma</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Intermediate</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+
+                <div class="main__card mix category-e" data-order="20" data-aos="flip-right" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>Advanced UI/UX Practices</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Advanced prototyping & interactions in Figma/Adobe XD</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Micro-interactions & animations</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Human-Computer Interaction (HCI) basics</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Designing for multiple platforms (mobile-first, desktop, tablet)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Conducting user testing & feedback loops</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Build a high-fidelity interactive prototype of a startup landing page</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Advanced</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="main__card mix category-e" data-order="21" data-aos="flip-right" data-aos-easing="ease-out-cubic" data-aos-duration="2000">
+                    <div class="main__card-details">
+                        <h5>Professional UI/UX Design (Advanced)</h5>
+                        <div class="main__card-info">
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Design systems at scale (Material Design, Apple HIG)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Design systems at scale (Material Design, Apple HIG)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>UX research methods (A/B testing, heatmaps, surveys)</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>UI/UX case studies & portfolio building</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Branding & consistency in digital products</p>
+                            </div>
+                            <div class="text__icons">
+                                <i class="uil uil-shield-check"></i> <p>Project: Create a complete UI/UX case study for a real-world app or website</p>
+                            </div>
+                            <div class="duration">
+                                <p>4 Weeks | Advanced</p>
+                            </div>
+                            <div class="main__card-btn">
+                                <button class="btn primary">Enroll Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <footer>
+        <div class="container footer__container">
+            <div class="footer__details">
+                <menu class="footer__menu">
+                    <a href="">Privacy</a>
+                    <a href="">Terms  and Conditions</a>
+                    <a href="">Other Interest</a>
+                    <a href="">Developer</a>
+                </menu>
+                <menu class="footer__social">
+                    <div class="footer__social__info">
+                        <i class="uil uil-facebook-f"></i>
+                        <i class="uil uil-whatsapp"></i>
+                        <i class="uil uil-linkedin-alt"></i>
+                        
+                    </div>
+
+                </menu>
+            </div>
+            <div class="footer__copy">
+                 <small>&copy;Adeks Web developer 2025. All right reserved</small>
+            </div>
+            
+        </div>
+    </footer>
+
+    <!-- aos -->
+     <!-- <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> -->
+
+     <script>
+       AOS.init();
+  </script>
+
+
+
+     <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- mixitup -->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js" integrity="sha512-nKZDK+ztK6Ug+2B6DZx+QtgeyAmo9YThZob8O3xgjqhw2IVQdAITFasl/jqbyDwclMkLXFOZRiytnUrXk/PM6A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+    <script>
+        containerEl = document.querySelector('.main__cards')
+        var mixer = mixitup(containerEl, {
+             selectors: {
+                 target: '.mix'
+             },
+             animation: {
+                  duration: 300
+            }
+        });
+    </script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      pagination: {
+        el: ".swiper-pagination",
+         spaceBetween: 50, // gap between slides
+         clickable: true,
+      },
+       breakpoints: {
+      0: { slidesPerView: 1 },
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 }
+    },
+    });
+  </script> 
+
+
+<script src="../main.js"></script>
+ 
+
+
+
+</body>
+</html>
